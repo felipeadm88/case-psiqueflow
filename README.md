@@ -112,6 +112,14 @@ profissional (web), paciente (PWA/Android) e API mobile versionada — tudo
 sob os guards de integração, release e deploy, com E2E Playwright e verificação
 pós-deploy por SHA.
 
+## Galeria
+
+| | |
+|---|---|
+| ![Landing - biblioteca terapêutica](docs/prints/landing-biblioteca-terapeutica.png) | ![App - baralhos terapêuticos](docs/prints/app-baralhos-terapeuticos.png) |
+| ![Pacientes - biblioteca de formulários](docs/prints/pacientes-biblioteca-formularios.png) | ![Pacientes - instrumentos](docs/prints/pacientes-instrumentos.png) |
+| ![Admin - importação de baralhos](docs/prints/admin-baralhos-importacao.png) | ![Android - dashboard clínico](docs/prints/android-dashboard-clinico.png) |
+
 ## Outros cases do portfólio
 
 - [ScrumBan / NexoFlow](https://github.com/felipeadm88/scrumban) — SaaS de gestão estratégica e de processos (com código aberto neste repo)
