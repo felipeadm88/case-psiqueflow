@@ -116,6 +116,7 @@ pós-deploy por SHA.
 
 | | |
 |---|---|
+| ![Dashboard](docs/prints/dashboard.png) | ![Pacientes](docs/prints/pacientes.png) |
 | ![Landing - biblioteca terapêutica](docs/prints/landing-biblioteca-terapeutica.png) | ![App - baralhos terapêuticos](docs/prints/app-baralhos-terapeuticos.png) |
 | ![Pacientes - biblioteca de formulários](docs/prints/pacientes-biblioteca-formularios.png) | ![Pacientes - instrumentos](docs/prints/pacientes-instrumentos.png) |
 | ![Admin - importação de baralhos](docs/prints/admin-baralhos-importacao.png) | ![Android - dashboard clínico](docs/prints/android-dashboard-clinico.png) |
