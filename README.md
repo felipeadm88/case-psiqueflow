@@ -123,6 +123,6 @@ pós-deploy por SHA.
 
 ## Outros cases do portfólio
 
-- [ScrumBan / NexoFlow](https://github.com/felipeadm88/scrumban) — SaaS de gestão estratégica e de processos (com código aberto neste repo)
+- [Case — NexoFlow](https://github.com/felipeadm88/case-nexoflow) — SaaS de gestão estratégica e de processos (com código aberto neste repo)
 - [Case — Diário do Psique](https://github.com/felipeadm88/case-diario-do-psique)
 - [Case — Cria Sales Agent](https://github.com/felipeadm88/case-cria-sales-agent)
